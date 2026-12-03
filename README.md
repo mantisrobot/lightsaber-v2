@@ -6,7 +6,7 @@ This source includes two libraries that have not been written by me. The FlashSt
 ![Lightsaber](https://github.com/mantisrobot/lightsaber/blob/main/cad%20saber.jpg?raw=true "Minifig Lightsaber")
 
 Check out the origonal build video here:
-[![Watch the video](https://github.com/mantisrobot/lightsaber/blob/main/E50_LEGO_SABER_b.jpg)](https://youtu.be/vEG3ZCfwG9I)
+[![Watch the video](https://github.com/mantisrobot/lightsaber-v2/blob/main/Giant%20Minifig%20Lightsaber%20Thumbnail.png)](https://youtu.be/vEG3ZCfwG9I)
 
 Suport my channel by purchaseing the STL files here:
 https://www.threeding.com/3d-model/14297-giant-scale-minifig-light-saber
