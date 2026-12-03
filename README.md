@@ -20,5 +20,18 @@ The arduino audio library has been modified to add a loopAudio() function. I hav
 ## Parts List
 Reference links provided in the [Parts List](./Denton%20Saber%20Parts.xls)
 
+## Amazon US Links:
+XAIO Samd21: https://link.amazon/B08Z0KgHp
+1W Oval Speaker: https://link.amazon/A03Al3ymo
+Neopixel Strip: https://link.amazon/B0aUFBCfG
+PLA-CF: https://link.amazon/B00OhJldQ 
+
+## Amazon UK Links:
+XAIO Samd21: https://link.amazon/B0bqC1Ujs
+1W Oval Speaker: https://link.amazon/B0879tcsC
+Neopixel Strip: https://amzn.to/3VzjxaM
+3.7V 18650 LiPo Battery: https://link.amazon/B04XHIo7r
+PLA-CF: https://link.amazon/B01vOPMli
+Polycarbonate Tube (30x27x300): https://www.ebay.co.uk/itm/276693351932
 
 
