@@ -1,2 +1,24 @@
-# lightsaber-v2
-Lightsaber V2 - Upgraded with custom PCB,  motion sensing and easier assembly!
+# minifig_lightsaber
+Giant Scale Minifig Lightsaber V2 Source
+
+This source includes two libraries that have not been written by me. The FlashStorage library and the samd21 audio library. However, I have made changes to tbe audio library to include a loop sample function.
+
+![Lightsaber](https://github.com/mantisrobot/lightsaber/blob/main/cad%20saber.jpg?raw=true "Minifig Lightsaber")
+
+Check out the origonal build video here:
+[![Watch the video](https://github.com/mantisrobot/lightsaber/blob/main/E50_LEGO_SABER_b.jpg)](https://youtu.be/vEG3ZCfwG9I)
+
+Suport my channel by purchaseing the STL files here:
+https://www.threeding.com/3d-model/14297-giant-scale-minifig-light-saber
+
+Minifig Light Saber Schematic:
+![schematic](https://github.com/mantisrobot/lightsaber/blob/main/shematic/Saber_bb.jpg?raw=true "Schematic")
+
+## Arduino Project
+The arduino audio library has been modified to add a loopAudio() function. I have included my version of the library in the LIBS directory. You will need to copy the audio libray directory to your arduino libray directory.
+
+## Parts List
+Reference links provided in the [Parts List](./Denton%20Saber%20Parts.xls)
+
+
+
