@@ -17,7 +17,12 @@ Eagle & Gerber files avaialble in EAGLE folder
 ![PCB](https://github.com/mantisrobot/lightsaber-v2/blob/main/PCB/PCB.jpg?raw=true "PCB") 
 
 ## Arduino Project
-The arduino audio library has been modified to add a loopAudio() function. I have included my version of the library in the LIBS directory. You will need to copy the audio libray directory to your arduino libray directory.
+The firmware is in the [ARDUINO](ARDUINO) folder. Open `ARDUINO/Saber2/Saber2.ino` in the Arduino IDE. V2 adds motion: swinging changes the hum, taps and clashes give a hit sound and a blade flash, and the saber switches itself off after a minute without movement.
+
+- [Firmware setup, libraries, uploading and tuning](ARDUINO/README.md)
+- [Pin map and build notes](ARDUINO/HARDWARE.md). This covers removing the XIAO's green power LED (sleep current drops to 160 µA, about 650 days of standby) and the battery-feed diode needed on V2.4 boards.
+
+The V2 firmware has its own audio engine, so it doesn't need the modified audio library in LIBS. That library is kept for the V1 code.
 
 ## Parts List
 Reference links provided in the [Parts List](https://github.com/mantisrobot/lightsaber-v2/blob/main/Denton%20Saber%20V2%20Parts.xls)
