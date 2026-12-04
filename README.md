@@ -3,7 +3,7 @@ Giant Scale Minifig Lightsaber V2 Source
 
 This source includes two libraries that have not been written by me. The FlashStorage library and the samd21 audio library. However, I have made changes to tbe audio library to include a loop sample function.
 
-![Lightsaber](https://github.com/mantisrobot/lightsaber/blob/main/cad%20saber.jpg?raw=true "Minifig Lightsaber")
+![Lightsaber](IMAGES/IMG_9562.jpg "Minifig Lightsaber V2")
 
 Check out the origonal build video here:
 [![Watch the video](https://github.com/mantisrobot/lightsaber-v2/blob/main/Giant%20Minifig%20Lightsaber%20Thumbnail.png)](https://youtu.be/vEG3ZCfwG9I)
@@ -40,5 +40,19 @@ Neopixel Strip: https://amzn.to/3VzjxaM
 3.7V 18650 LiPo Battery: https://link.amazon/B04XHIo7r
 PLA-CF: https://link.amazon/B01vOPMli
 Polycarbonate Tube (30x27x300): https://www.ebay.co.uk/itm/276693351932
+
+## Build Images
+
+![Two finished sabers](IMAGES/IMG_9560.jpg "Two finished sabers")
+*Two finished sabers: a grey hilt, and a clear hilt showing the battery and wiring inside.*
+
+![Display stand](IMAGES/IMG_9561.jpg "Display stand")
+*The display stand, with a minifig hand to hold the saber.*
+
+![Printed hilt halves](IMAGES/IMG_9563.jpg "Printed hilt halves")
+*Printed hilt halves.*
+
+![Saber PCB](IMAGES/IMG_9564.jpg "Saber PCB")
+*The Saber PCB, with the accelerometer, amp, charger, volume trimmer and the blade and speaker connectors. The XIAO SAMD21 mounts on the through-hole pads.*
 
 
