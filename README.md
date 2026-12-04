@@ -1,7 +1,7 @@
 # minifig_lightsaber
-Giant Scale Minifig Lightsaber V2 Source
+Giant Scale Minifig Lightsaber V2
 
-This source includes two libraries that have not been written by me. The FlashStorage library and the samd21 audio library. However, I have made changes to tbe audio library to include a loop sample function.
+Here's my transparent handle version. Pointless, but fun.
 
 ![Lightsaber](IMAGES/IMG_9562.jpg "Minifig Lightsaber V2")
 
