@@ -13,7 +13,7 @@ https://www.threeding.com/3d-model/14297-giant-scale-minifig-light-saber
 
 Minifig Light Saber Schematic & PCB (Eagle & Gerber files avaialble in EAGLE folder):
 ![schematic](https://github.com/mantisrobot/lightsaber-v2/blob/main/PCB/saber_schematic_V2.png?raw=true "Schematic")
-![schematic](https://github.com/mantisrobot/lightsaber-v2/blob/main/PCB/pcb.jpg?raw=true "PCB")
+![PCB](https://github.com/mantisrobot/lightsaber-v2/blob/main/PCB/PCB.jpg?raw=true "PCB) 
 
 ## Arduino Project
 The arduino audio library has been modified to add a loopAudio() function. I have included my version of the library in the LIBS directory. You will need to copy the audio libray directory to your arduino libray directory.
