@@ -20,7 +20,7 @@ Eagle & Gerber files avaialble in EAGLE folder
 The arduino audio library has been modified to add a loopAudio() function. I have included my version of the library in the LIBS directory. You will need to copy the audio libray directory to your arduino libray directory.
 
 ## Parts List
-Reference links provided in the [Parts List](./Denton%20Saber%20Parts.xls)
+Reference links provided in the [Parts List](https://github.com/mantisrobot/lightsaber-v2/blob/main/Denton%20Saber%20V2%20Parts.xls)
 
 ## Amazon US Links:
 XAIO Samd21: https://link.amazon/B08Z0KgHp
